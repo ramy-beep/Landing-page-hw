@@ -5,3 +5,24 @@ body {
     color: var(--text-color);
     background-color: var(--light-color);
 }
+
+.site-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav {
+    display: flex;
+    gap: var(--space);
+}
+
+/* car cards side by side */
+.cars-list {
+    display: flex;
+    gap: var(--space);
+}
+
+.card {
+    flex: 1;
+}
