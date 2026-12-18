@@ -18,7 +18,7 @@ body {
 }
 
 /* car cards side by side */
-.cars-list {
+.car-list {
     display: flex;
     gap: var(--space);
 }
