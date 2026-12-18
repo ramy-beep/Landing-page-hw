@@ -1,7 +1,15 @@
-@import url("variables.css");
+@import url("https://fonts.googleapis.com/css2?family=Courier+Prime&display=swap");
+
+:root {
+    --main-color: #c0392b;
+    --dark-color: #222222;
+    --light-color: #f4f4f4;
+    --text-color: #333333;
+    --space: 20px;
+}
 
 body {
-    font-family: Arial, sans-serif;
+    font-family: 'Courier Prime', monospace;
     color: var(--text-color);
     background-color: var(--light-color);
 }
@@ -17,7 +25,6 @@ body {
     gap: var(--space);
 }
 
-/* car cards side by side */
 .car-list {
     display: flex;
     gap: var(--space);
