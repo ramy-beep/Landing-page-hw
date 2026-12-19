@@ -1,23 +1,34 @@
 @import url("https://fonts.googleapis.com/css2?family=Courier+Prime&display=swap");
 
 :root {
-    --main-color: #c0392b;
-    --dark-color: #222222;
-    --light-color: #f4f4f4;
-    --text-color: #333333;
+    --main-color: rgb(255, 153, 0);
+    --dark-color: rgb(67, 67, 67);
+    --card-color: rgb(50, 50, 50);
+    --text-color: rgb(240, 240, 240);
     --space: 20px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
 }
 
 body {
     font-family: 'Courier Prime', monospace;
     color: var(--text-color);
-    background-color: var(--light-color);
+    background-color: var(--dark-color);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
 }
 
 .site-header {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    padding: var(--space);
+    margin-bottom: 30px;
+    border-bottom: 2px solid var(--main-color);
 }
 
 .nav {
@@ -25,11 +36,58 @@ body {
     gap: var(--space);
 }
 
+.nav a {
+    color: var(--text-color);
+    text-decoration: none;
+}
+
+main section {
+    max-width: 800px;
+    margin: 0 auto 40px auto;
+    padding: 0 var(--space);
+    text-align: center;
+}
+
+main h2 {
+    color: var(--main-color);
+    margin-bottom: 10px;
+}
+
+main a {
+    color: var(--main-color);
+}
+
+main p {
+    margin-bottom: 15px;
+}
+
 .car-list {
     display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
     gap: var(--space);
 }
 
 .card {
     flex: 1;
+    min-width: 220px;
+    background-color: var(--card-color);
+    border-radius: 20px;
+    padding-bottom: 10px;
+}
+
+.card img {
+    display: block;
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 20px 20px 0 0;
+    margin-bottom: 10px;
+}
+
+footer {
+    margin-top: auto;
+    padding: var(--space);
+    text-align: center;
+    border-top: 2px solid var(--main-color);
 }
