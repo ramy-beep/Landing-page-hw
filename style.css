@@ -90,6 +90,10 @@ main p {
     margin-bottom: 10px;
 }
 
+.card h3 {
+    padding: 10px;
+}
+
 footer {
     margin-top: auto;
     padding: var(--space);
